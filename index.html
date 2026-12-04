@@ -250,6 +250,8 @@ section[id]{scroll-margin-top:4rem}
 .offres-paiement h3{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:1.7rem;line-height:1.3;color:var(--cream);margin-bottom:0.7rem}
 .offres-paiement p{color:var(--cream-dim);line-height:1.85;max-width:780px}
 .offres-paiement a{color:var(--gold)}
+.offres-paiement p+p{margin-top:0.9rem}
+.offres-paiement .petit{font-size:0.85rem;opacity:0.85}
 .modal-facilites{margin-top:0.8rem;color:var(--cream)}
 .nav-links{gap:1.8rem}
 .nav-links a{white-space:nowrap}
@@ -550,7 +552,7 @@ nav{padding-left:3rem;padding-right:3rem}
     <div class="fade-in">
       <span class="section-tag">Comment je travaille</span>
       <h2 class="section-title">Trois façons<br><em>de travailler ensemble.</em></h2>
-      <p class="offres-intro">Chaque format a son ampleur. Tous partagent la même exigence : un travail en tête à tête, préparé, suivi, et dont vous gardez une trace écrite.</p>
+      <p class="offres-intro">Chaque format a son ampleur. Tous partagent la même exigence : un travail en tête à tête, préparé, suivi, et dont vous gardez une trace écrite. Et dans chacun, le lien continue au-delà des séances.</p>
     </div>
     <div class="offres-grid fade-in" style="transition-delay:0.1s">
       <div class="offre" role="button" tabindex="0" aria-haspopup="dialog" onclick="openModal('cartographie')">
@@ -561,6 +563,7 @@ nav{padding-left:3rem;padding-right:3rem}
           <li>Un état des lieux de votre situation</li>
           <li>Vos réflexes et vos ressources, mis en lumière</li>
           <li>Une synthèse écrite sous 48 h</li>
+          <li>Des fiches conseil, et vos questions après la séance</li>
           <li>En visio, 120 minutes</li>
         </ul>
         <div class="offre-price">250 €</div>
@@ -576,6 +579,7 @@ nav{padding-left:3rem;padding-right:3rem}
           <li>8 séances de 90 min en visio, environ toutes les deux semaines</li>
           <li>Un axe prioritaire, qu'on ajuste en route</li>
           <li>Un point d'étape écrit chaque mois</li>
+          <li>Des échanges entre les séances et des fiches conseil</li>
           <li>Des exercices entre les séances, adaptés à vous</li>
         </ul>
         <div class="offre-price">2 100 €</div>
@@ -590,12 +594,19 @@ nav{padding-left:3rem;padding-right:3rem}
           <li>14 séances de 90 min en visio sur 6 mois</li>
           <li>Un travail sur plusieurs axes : travail, vie personnelle, relations</li>
           <li>Vous pouvez m'écrire entre les séances : réponse sous 24 h</li>
+          <li>Des fiches conseil au-delà des comptes rendus</li>
           <li>Une synthèse finale de tout le chemin</li>
         </ul>
         <div class="offre-price">4 200 €</div>
         <span class="offre-price-sub">En 3 fois, arrangements possibles</span>
         <div class="offre-discover">Voir le détail →</div>
       </div>
+    </div>
+    <div class="offres-paiement fade-in">
+      <h3>Entre les séances, le lien ne se coupe jamais.</h3>
+      <p>Le travail ne s'arrête pas quand l'écran s'éteint. Les échanges restent possibles : vous pouvez me poser vos questions sur ce que nous avons vu ensemble, revenir sur un point resté flou, me dire ce qui a résisté.</p>
+      <p>Au-delà des comptes rendus, vous recevez des fiches conseil, écrites pour vous, à garder et à relire. Et lorsque l'accompagnement s'achève, la porte reste ouverte.</p>
+      <p class="petit">Ces échanges ne sont pas un service d'urgence. En cas de danger, appelez le 15 ou le 112.</p>
     </div>
     <div class="offres-paiement fade-in">
       <h3>Si le règlement pose question, parlons-en.</h3>
@@ -617,6 +628,8 @@ nav{padding-left:3rem;padding-right:3rem}
           <li>Vos réflexes et vos ressources, mis en lumière</li>
           <li>Les priorités, choisies ensemble</li>
           <li>Une synthèse écrite sous 48 heures</li>
+          <li>Des fiches conseil, en plus de la synthèse</li>
+          <li>Vos questions, ensuite, sur ce que nous avons vu ensemble</li>
           <li>En visio, 120 minutes</li>
         </ul>
     <div class="modal-price-block">
@@ -640,7 +653,8 @@ nav{padding-left:3rem;padding-right:3rem}
           <li>Un axe prioritaire, qu'on ajuste en route</li>
           <li>Un point d'étape écrit à la fin de chaque mois</li>
           <li>Des exercices entre les séances, adaptés à vous</li>
-          <li>Vos questions par message entre deux séances</li>
+          <li>Des échanges entre les séances : vos questions sur ce que nous avons vu ensemble</li>
+          <li>Des fiches conseil, au-delà des points d'étape</li>
         </ul>
     <div class="modal-price-block">
       <span class="modal-price">2 100 €</span>
@@ -662,8 +676,10 @@ nav{padding-left:3rem;padding-right:3rem}
           <li>14 séances de 90 minutes sur 6 mois</li>
           <li>Un travail sur plusieurs axes</li>
           <li>Vous pouvez m'écrire entre les séances : réponse sous 24 heures</li>
+          <li>Des fiches conseil, au-delà des comptes rendus</li>
           <li>Des outils et des ressources au fil du parcours</li>
           <li>Une synthèse finale de tout le chemin parcouru</li>
+          <li>Vos questions sur ce que nous avons vu ensemble, même après la fin</li>
         </ul>
     <div class="modal-price-block">
       <span class="modal-price">4 200 €</span>
@@ -707,7 +723,15 @@ nav{padding-left:3rem;padding-right:3rem}
         <summary>Comment se déroule une séance ?</summary>
         <div class="faq-answer">
           <p>En visio, dans un endroit calme, en confidentialité. On part de maintenant : ce qui s'est passé, ce qui vous occupe. On s'arrête sur une scène précise, regardée de près comme un arrêt sur image. On met des mots. On choisit enfin une chose à essayer ou à observer avant la fois suivante.</p>
-          <p>Côté écrit : une synthèse après la séance Cartographie, un point d'étape chaque mois en Architecture, une synthèse finale en Intégral.</p>
+          <p>Côté écrit : une synthèse après la séance Cartographie, un point d'étape chaque mois en Architecture, une synthèse finale en Intégral. S'y ajoutent des fiches conseil.</p>
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>Puis-je vous écrire entre les séances ?</summary>
+        <div class="faq-answer">
+          <p>Oui. Posez vos questions sur ce que nous avons vu ensemble, revenez sur un point, dites-moi ce qui a résisté. En Intégral, je réponds sous 24 heures. Dans les autres formats, je réponds dès que je le peux.</p>
+          <p>Au-delà des comptes rendus, vous recevez des fiches conseil. Et quand l'accompagnement s'achève, vos questions sur le chemin parcouru restent les bienvenues. Le lien ne se coupe jamais.</p>
+          <p>Ces échanges ne sont pas un service d'urgence. En cas de danger, appelez le 15 ou le 112.</p>
         </div>
       </details>
       <details class="faq-item">
