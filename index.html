@@ -268,6 +268,32 @@ nav{padding-left:3rem;padding-right:3rem}
   .sources{grid-template-columns:1fr}
   .source-group,.offres-paiement{padding:1.8rem 1.4rem}
 }
+.parcours{margin-top:3rem;padding:2.6rem 2.5rem;border:1px solid var(--gold);background:rgba(74,173,204,0.09)}
+.parcours-tag{display:block;font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem}
+.parcours h3{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.7rem,2.8vw,2.3rem);line-height:1.25;color:var(--cream);margin-bottom:1rem;max-width:820px}
+.parcours p{color:var(--cream);line-height:1.85;max-width:820px}
+.parcours .petit{color:var(--cream-dim);font-size:0.85rem}
+.parcours-lignes{margin:1.8rem 0 1.2rem;border-top:0.5px solid var(--border-gold)}
+.parcours-ligne{display:grid;grid-template-columns:8.5rem 1fr auto;gap:1.5rem;align-items:center;padding:1.1rem 0;border-bottom:0.5px solid var(--border-gold)}
+.parcours-nom{font-size:0.75rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold)}
+.parcours-points{display:flex;flex-wrap:wrap;align-items:center;gap:0.5rem}
+.parcours-points i{width:11px;height:11px;border-radius:50%;border:1px solid var(--gold)}
+.parcours-points i.faite{width:17px;height:17px;background:var(--gold);box-shadow:0 0 0 4px rgba(74,173,204,0.25);margin:0 0.4rem 0 4px}
+.parcours-total{font-size:0.95rem;color:var(--cream);text-align:right;line-height:1.5}
+.parcours-total span{display:block;font-size:0.8rem;color:var(--cream-dim)}
+.parcours+.offres-grid{margin-top:2.5rem}
+.offre-suite{min-height:7.4rem;margin-bottom:1.2rem;padding:0.9rem 1rem;border-left:2px solid var(--gold);background:rgba(74,173,204,0.11);font-size:0.82rem;line-height:1.65;color:var(--cream-dim)}
+.offre-suite strong{display:block;font-weight:500;color:var(--cream);margin-bottom:0.25rem}
+.modal .offre-suite{min-height:0;margin-bottom:1.5rem}
+@media(max-width:900px){
+  .parcours{padding:1.8rem 1.4rem}
+  .parcours-ligne{grid-template-columns:1fr;gap:0.7rem}
+  .parcours-total{text-align:left}
+  .parcours-points{gap:0.3rem}
+  .parcours-points i{width:9px;height:9px}
+  .parcours-points i.faite{width:14px;height:14px}
+  .offre-suite{min-height:0}
+}
 @media(prefers-reduced-motion:reduce){.fade-in{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style>
 <noscript><style>.fade-in{opacity:1;transform:none}</style></noscript>
@@ -554,11 +580,30 @@ nav{padding-left:3rem;padding-right:3rem}
       <h2 class="section-title">Trois façons<br><em>de travailler ensemble.</em></h2>
       <p class="offres-intro">Chaque format a son ampleur. Tous partagent la même exigence : un travail en tête à tête, préparé, suivi, et dont vous gardez une trace écrite. Et dans chacun, le lien continue au-delà des séances.</p>
     </div>
+    <div class="parcours fade-in">
+      <span class="parcours-tag">À savoir avant de choisir</span>
+      <h3>Votre première séance peut devenir la première de votre programme complet.</h3>
+      <p>Vous pouvez commencer par la seule Cartographie, sans rien engager de plus. Et si, dans les trois mois qui suivent, vous choisissez Architecture ou Intégral, elle s'inscrit dans ce programme : elle en devient la première séance et les 250 € déjà réglés sont déduits. Rien n'est facturé en plus.</p>
+      <div class="parcours-lignes">
+        <div class="parcours-ligne">
+          <div class="parcours-nom">Architecture</div>
+          <div class="parcours-points" aria-hidden="true"><i class="faite"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="parcours-total">Cartographie + 7 séances<span>2 100 € au total, Cartographie comprise</span></div>
+        </div>
+        <div class="parcours-ligne">
+          <div class="parcours-nom">Intégral</div>
+          <div class="parcours-points" aria-hidden="true"><i class="faite"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="parcours-total">Cartographie + 13 séances<span>4 200 € au total, Cartographie comprise</span></div>
+        </div>
+      </div>
+      <p class="petit">Le point plein représente votre Cartographie, les autres les séances à venir. La déduction porte sur la première échéance : 800 € à la signature pour Architecture, 1 430 € pour Intégral. Les échéances suivantes ne changent pas. Passé trois mois, le format choisi se souscrit à son tarif habituel, avec toutes ses séances.</p>
+    </div>
     <div class="offres-grid fade-in" style="transition-delay:0.1s">
       <div class="offre" role="button" tabindex="0" aria-haspopup="dialog" onclick="openModal('cartographie')">
         <span class="offre-name">Cartographie</span>
         <div class="offre-title">Séance unique</div>
         <div class="offre-tagline">Faire le point, sérieusement.</div>
+        <div class="offre-suite"><strong>Peut s'inscrire ensuite dans un programme complet</strong>Si vous le choisissez sous 3 mois, elle en devient la première séance : 250 € déduits.</div>
         <ul class="offre-details">
           <li>Un état des lieux de votre situation</li>
           <li>Vos réflexes et vos ressources, mis en lumière</li>
@@ -567,7 +612,7 @@ nav{padding-left:3rem;padding-right:3rem}
           <li>En visio, 120 minutes</li>
         </ul>
         <div class="offre-price">250 €</div>
-        <span class="offre-price-sub">Sans suite obligatoire, déduite si vous continuez sous 3 mois</span>
+        <span class="offre-price-sub">Une séance, sans suite obligatoire</span>
         <div class="offre-discover">Voir le détail →</div>
       </div>
       <div class="offre featured" role="button" tabindex="0" aria-haspopup="dialog" onclick="openModal('architecture')">
@@ -575,6 +620,7 @@ nav{padding-left:3rem;padding-right:3rem}
         <span class="offre-name">Architecture</span>
         <div class="offre-title">3 mois</div>
         <div class="offre-tagline">Trois mois sur un axe qui compte.</div>
+        <div class="offre-suite"><strong>Cartographie déjà faite ?</strong>Depuis moins de 3 mois, elle est votre première séance : il en reste 7, 250 € déduits.</div>
         <ul class="offre-details">
           <li>8 séances de 90 min en visio, environ toutes les deux semaines</li>
           <li>Un axe prioritaire, qu'on ajuste en route</li>
@@ -590,6 +636,7 @@ nav{padding-left:3rem;padding-right:3rem}
         <span class="offre-name">Intégral</span>
         <div class="offre-title">6 mois</div>
         <div class="offre-tagline">Six mois pour les grands tournants.</div>
+        <div class="offre-suite"><strong>Cartographie déjà faite ?</strong>Depuis moins de 3 mois, elle est votre première séance : il en reste 13, 250 € déduits.</div>
         <ul class="offre-details">
           <li>14 séances de 90 min en visio sur 6 mois</li>
           <li>Un travail sur plusieurs axes : travail, vie personnelle, relations</li>
@@ -601,11 +648,6 @@ nav{padding-left:3rem;padding-right:3rem}
         <span class="offre-price-sub">En 3 fois, arrangements possibles</span>
         <div class="offre-discover">Voir le détail →</div>
       </div>
-    </div>
-    <div class="offres-paiement fade-in">
-      <h3>Commencer par la Cartographie, puis continuer : rien n'est facturé en plus.</h3>
-      <p>Si vous poursuivez dans les trois mois qui suivent la séance, nous prenons le tout comme un seul parcours. La Cartographie devient la première séance du format choisi, et les 250 € déjà réglés sont déduits de son prix. Au total, vous payez 2 100 € pour Architecture, avec 7 séances encore à venir, ou 4 200 € pour Intégral, avec 13 séances encore à venir.</p>
-      <p>La déduction porte sur la première échéance : 800 € à la signature pour Architecture, 1 430 € pour Intégral. Les échéances suivantes ne changent pas.</p>
     </div>
     <div class="offres-paiement fade-in">
       <h3>Entre les séances, le lien ne se coupe jamais.</h3>
@@ -628,6 +670,7 @@ nav{padding-left:3rem;padding-right:3rem}
     <div class="modal-title">Séance unique</div>
     <div class="modal-tagline">Faire le point, sérieusement.</div>
     <div class="modal-desc">Deux heures entières pour poser les choses à plat et voir clair. Ce qui pèse aujourd'hui, ce qui se répète, ce que vous savez déjà faire sans plus le compter, et ce qui mérite d'être travaillé en premier. Vous repartez avec un document écrit pour vous, que vous pourrez relire à tête reposée.</div>
+    <div class="offre-suite"><strong>Elle peut devenir la première séance de votre programme complet</strong>Si vous choisissez Architecture ou Intégral dans les 3 mois, elle s'y inscrit : ses 250 € sont déduits et rien n'est facturé en plus.</div>
     <ul class="modal-details">
           <li>Un état des lieux de votre situation</li>
           <li>Vos réflexes et vos ressources, mis en lumière</li>
@@ -639,7 +682,7 @@ nav{padding-left:3rem;padding-right:3rem}
         </ul>
     <div class="modal-price-block">
       <span class="modal-price">250 €</span>
-      <span class="modal-price-sub">Rien ne vous engage à continuer. Si vous poursuivez dans les 3 mois, rien n'est facturé en plus.</span>
+      <span class="modal-price-sub">Rien ne vous engage à continuer</span>
       <div class="modal-payment"><strong>Modalités de paiement</strong><br>En une fois, à la réservation, par virement bancaire.<div class="modal-facilites">Des facilités de paiement peuvent être proposées au cas par cas.</div></div>
     </div>
     <a href="#contact" class="modal-cta" data-formule="cartographie" onclick="closeModal('cartographie')">Demander un échange à ce sujet →</a>
