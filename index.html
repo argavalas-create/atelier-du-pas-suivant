@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="h9Bt3n3tCiEz8jQKOChytx7BB4w2GByHkAhukx6P0zg">
 <title>L'Atelier du Pas Suivant | Coaching individuel en visio</title>
-<meta name="description" content="Coaching individuel en visio. Un travail qui pèse, une décision qui traîne, la même scène qui revient : on regarde ça de près et on avance pas à pas.">
+<meta name="description" content="Coaching individuel en visio, exigeant et sur mesure. Une décision qui pèse, une scène qui revient : on les regarde de près et on avance pas à pas.">
 <meta name="keywords" content="coaching, développement personnel, performance, dirigeants, cadres, coaching en ligne, mentorat">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://atelier-du-pas-suivant.fr">
@@ -57,7 +57,6 @@ section{padding:7rem 4rem}
 .section-tag{font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;display:block}
 .section-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.5vw,3rem);font-weight:300;line-height:1.15;color:var(--cream);margin-bottom:1.5rem}
 .section-title em{font-style:italic;color:var(--cream-dim)}
-.sep{width:40px;height:0.5px;background:var(--gold-dim);margin:0 0 2rem}
 
 /* POINT DE DÉPART */
 .manifeste{padding:7rem 4rem}
@@ -70,14 +69,6 @@ section{padding:7rem 4rem}
   color:var(--cream);
   margin-bottom:2.5rem;
   padding:0 1rem;
-}
-.manifeste-quote::before, .manifeste-quote::after{
-  content:'';
-  display:block;
-  width:40px;
-  height:0.5px;
-  background:var(--gold);
-  margin:1.5rem auto;
 }
 .manifeste-text{
   font-size:1rem;
@@ -106,7 +97,7 @@ section{padding:7rem 4rem}
 .offre-tagline{font-size:0.85rem;color:var(--cream-dim);font-style:italic;margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:0.5px solid var(--border)}
 .offre-details{font-size:0.82rem;color:var(--cream-dim);margin-bottom:1.5rem;line-height:1.8;flex:1}
 .offre-details li{list-style:none;padding:0.25rem 0;display:flex;gap:0.75rem;align-items:flex-start}
-.offre-details li::before{content:'—';color:var(--gold-dim);flex-shrink:0}
+.offre-details li::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--gold);flex-shrink:0;margin-top:0.65em}
 .offre-discover{margin-top:auto;font-size:0.78rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:0.5rem;padding-top:1.5rem;border-top:0.5px solid var(--border)}
 
 .modal-overlay{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(8,8,15,0.88);backdrop-filter:blur(8px);z-index:1000;align-items:center;justify-content:center;padding:2rem;overflow-y:auto}
@@ -121,7 +112,7 @@ section{padding:7rem 4rem}
 .modal-desc{font-size:0.9rem;color:var(--cream-dim);line-height:1.8;margin-bottom:1.5rem}
 .modal-details{margin-bottom:1.5rem}
 .modal-details li{list-style:none;padding:0.3rem 0;font-size:0.85rem;color:var(--cream-dim);display:flex;gap:0.75rem}
-.modal-details li::before{content:'—';color:var(--gold);flex-shrink:0}
+.modal-details li::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--gold);flex-shrink:0;margin-top:0.65em}
 .modal-price-block{padding:1.5rem;border:0.5px solid var(--border-gold);background:rgba(74,173,204,0.04);margin-bottom:1.5rem}
 .modal-price{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:300;color:var(--cream);display:block;margin-bottom:0.3rem}
 .modal-price-sub{font-size:0.8rem;color:var(--cream-dim);margin-bottom:1rem;display:block}
@@ -245,6 +236,36 @@ section[id]{scroll-margin-top:4rem}
   .offre{padding:2rem 1.5rem}
   #faq .container{padding:0 2rem !important}
 }
+/* Inspirations et règlement */
+.sources-intro,.offres-intro{max-width:720px;color:var(--cream-dim);line-height:1.85}
+.sources{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-top:3.5rem}
+.source-group{border:0.5px solid var(--border);background:rgba(14,14,26,0.5);padding:2.5rem}
+.source-group h3{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:1.6rem;line-height:1.25;color:var(--cream)}
+.source-group dt{font-size:0.75rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold);margin-top:1.6rem;margin-bottom:0.35rem}
+.source-group dd{font-size:0.92rem;line-height:1.8;color:var(--cream-dim)}
+.sources-quote{max-width:780px;margin:4.5rem auto 0;text-align:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.5;color:var(--cream)}
+.sources-quote cite{display:block;margin-top:1rem;font-family:'DM Sans',sans-serif;font-style:normal;font-size:0.75rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold)}
+.sources-note{max-width:640px;margin:2.5rem auto 0;text-align:center;font-size:0.85rem;line-height:1.75;color:var(--cream-dim)}
+.offres-paiement{margin-top:2.5rem;padding:2.2rem 2.5rem;border:0.5px solid var(--border-gold);background:rgba(74,173,204,0.04)}
+.offres-paiement h3{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:1.7rem;line-height:1.3;color:var(--cream);margin-bottom:0.7rem}
+.offres-paiement p{color:var(--cream-dim);line-height:1.85;max-width:780px}
+.offres-paiement a{color:var(--gold)}
+.modal-facilites{margin-top:0.8rem;color:var(--cream)}
+.nav-links{gap:1.8rem}
+.nav-links a{white-space:nowrap}
+nav{padding-left:3rem;padding-right:3rem}
+@media(max-width:1200px){
+  nav{padding:1.2rem 1.5rem}
+  .nav-burger{display:block}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#08080F;border-bottom:0.5px solid var(--border);padding:0.5rem 1.5rem 1.2rem}
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:0.8rem 0}
+  .nav-links a.nav-cta{padding:0.8rem;text-align:center;margin-top:0.5rem}
+}
+@media(max-width:900px){
+  .sources{grid-template-columns:1fr}
+  .source-group,.offres-paiement{padding:1.8rem 1.4rem}
+}
 @media(prefers-reduced-motion:reduce){.fade-in{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style>
 <noscript><style>.fade-in{opacity:1;transform:none}</style></noscript>
@@ -301,6 +322,7 @@ section[id]{scroll-margin-top:4rem}
     <li><a href="#manifeste">Point de départ</a></li>
     <li><a href="#approche">Approche</a></li>
     <li><a href="#atelier">L'Atelier</a></li>
+    <li><a href="#inspirations">Inspirations</a></li>
     <li><a href="#offres">Offres</a></li>
     <li><a href="#faq">FAQ</a></li>
     <li><a href="#contact" class="nav-cta">Échange offert</a></li>
@@ -312,12 +334,12 @@ section[id]{scroll-margin-top:4rem}
     <div class="hero-left">
       <span class="hero-tag">Coaching individuel · En visio</span>
       <h1 class="hero-title">Vous tenez bon.<br>Et pourtant,<br><em>quelque chose pèse.</em></h1>
-      <p class="hero-sub">Un travail qui coûte plus qu'avant, une décision qui traîne, la même scène qui revient. Ce n'est pas rien. Je vous propose de regarder ça de près, ensemble, et d'avancer pas à pas.</p>
+      <p class="hero-sub">Un travail qui coûte plus qu'avant. Une décision que l'on repousse depuis des mois. Une scène qui revient, encore, avec d'autres visages. Cela compte, et cela mérite mieux qu'un conseil rapide. Je vous propose un travail exigeant, en tête à tête, pour regarder de près ce qui se joue et avancer pas à pas.</p>
       <div class="hero-actions">
         <a href="#contact" class="hero-cta" data-formule="appel">Demander l'échange offert <span class="hero-cta-arrow">→</span></a>
         <a href="#offres" class="hero-link">Voir les formats et tarifs</a>
       </div>
-      <p class="hero-note">20 minutes au téléphone, sans engagement. Séances en visio.</p>
+      <p class="hero-note">20 minutes au téléphone, offertes et sans engagement. Séances en visio.</p>
     </div>
     <div class="hero-visual" style="display:flex;align-items:center;justify-content:center;position:relative;min-height:400px;">
       <svg viewBox="0 0 300 300" width="300" height="300" style="position:relative;z-index:1;" xmlns="http://www.w3.org/2000/svg">
@@ -366,19 +388,19 @@ section[id]{scroll-margin-top:4rem}
   <div class="manifeste-container fade-in">
     <span class="section-tag">Point de départ</span>
     <div class="manifeste-quote">
-      « Rien de tout cela ne veut dire que vous fonctionnez mal. »
+      « Rien de tout cela ne veut dire que vous fonctionnez mal. »
     </div>
     <p class="manifeste-text">
-      Vous travaillez peut-être là où chaque décision a un coût, où l'on attend beaucoup de vous, tout le temps. Quand on vit ça, on a besoin d'un accompagnement qui suive.
+      Les personnes qui viennent me voir ont souvent beaucoup porté. Elles ont assumé des responsabilités, traversé des périodes lourdes, continué d'avancer quand il aurait fallu pouvoir s'arrêter. Cela force le respect. Et cela finit par coûter.
     </p>
     <p class="manifeste-text">
-      Je m'appuie sur ce qui a été étudié et éprouvé à propos du comportement, de l'attention et de la décision. <strong>Un cadre clair, des outils précis, et des choses qu'on peut observer.</strong>
+      Ce qui les retient est rarement un manque. C'est souvent une qualité devenue trop lourde à porter seule : <strong>une vigilance qui ne se relâche plus, une exigence qui ne reconnaît plus aucune victoire, une attention aux autres qui oublie la sienne.</strong> On ne va pas vous les retirer. On va leur trouver une place plus juste.
     </p>
     <p class="manifeste-text">
-      Aucune méthode ne suffit seule. Je continue à étudier les approches comportementales, la philosophie, l'attention, les relations. <strong>Ce que je vous propose s'enrichit avec le temps.</strong>
+      Cela demande du sérieux. Je ne vous offrirai ni recette, ni formule, ni promesse de métamorphose. <strong>Je vous offre du temps, une attention entière et une méthode que l'on ajuste à vous.</strong>
     </p>
     <p class="manifeste-text">
-      On avance avec sérieux, dans la durée, et à votre rythme.
+      Le pas suivant se prépare avec rigueur, dans la durée, et avec le respect entier de votre intelligence.
     </p>
   </div>
 </section>
@@ -389,41 +411,40 @@ section[id]{scroll-margin-top:4rem}
     <div class="approche-grid">
       <div class="fade-in">
         <span class="section-tag">Ce qui vous amène, peut-être</span>
-        <h2 class="section-title">Vous savez faire beaucoup.<br><em>Et pourtant, ça coince.</em></h2>
-        <div class="sep"></div>
+        <h2 class="section-title">Vous savez faire beaucoup.<br><em>Et pourtant, quelque chose résiste.</em></h2>
         <div class="approche-text">
-          <p>Les personnes que j'accompagne ne manquent pas de compétences. Elles tiennent, elles avancent. Mais quelque chose les retient, et c'est difficile à nommer.</p>
-          <p>La même scène qui revient, comme une cassette. Une exigence qui fait avancer et qui isole. Un fond tendu même quand à peu près tout va. Une décision reportée depuis des semaines.</p>
-          <p>On va <strong>regarder ça de près</strong>, mettre des mots dessus, et en faire quelque chose de concret.</p>
+          <p>Les personnes que j'accompagne ne manquent pas de compétences. Elles réfléchissent, elles décident, elles tiennent. Elles sentent pourtant qu'une force les retient, et elles peinent à la nommer.</p>
+          <p>C'est parfois la même scène qui revient, comme une cassette que l'on connaît par cœur et que l'on ne parvient pas à arrêter. C'est parfois une exigence qui a longtemps fait avancer et qui désormais isole. C'est parfois un fond tendu qui demeure alors même que tout va à peu près bien. C'est parfois une décision dont on a réuni tous les éléments, et autour de laquelle on tourne depuis des semaines.</p>
+          <p>Notre travail consiste à <strong>regarder cela de près, à mettre des mots justes, puis à en faire un mouvement réel dans votre vie.</strong> Comprendre ne suffit pas. Il faut aussi essayer, observer, recommencer.</p>
         </div>
       </div>
       <div class="pillars fade-in" style="transition-delay:0.15s">
         <div class="pillar">
           <span class="pillar-num">01</span>
           <div class="pillar-content">
-            <h4>Prendre le temps</h4>
-            <p>On change rarement durablement en trois séances. Il faut de la régularité et un engagement des deux côtés. Le vôtre, et le mien.</p>
+            <h4>Le temps long</h4>
+            <p>Un changement profond ne se décrète pas en trois séances. Il demande de la régularité, de la patience et un engagement des deux côtés. Le vôtre, et le mien.</p>
           </div>
         </div>
         <div class="pillar">
           <span class="pillar-num">02</span>
           <div class="pillar-content">
-            <h4>Partir de vous</h4>
-            <p>Pas de modèle tout fait. On part de ce qui vous anime, de ce qui vous freine, et de ce que vous savez déjà faire.</p>
+            <h4>Votre singularité</h4>
+            <p>Aucun modèle tout fait. On part de ce qui vous anime, de ce qui vous freine, et de tout ce que vous savez déjà faire sans plus le compter.</p>
           </div>
         </div>
         <div class="pillar">
           <span class="pillar-num">03</span>
           <div class="pillar-content">
-            <h4>Écouter les émotions</h4>
-            <p>Une émotion apporte une information. Quand vous la lisez mieux, elle prend moins toute la place.</p>
+            <h4>Les émotions, prises au sérieux</h4>
+            <p>Une émotion porte une information. La reconnaître, lui donner sa juste place, l'écouter sans lui céder le gouvernail : beaucoup de choses en dépendent.</p>
           </div>
         </div>
         <div class="pillar">
           <span class="pillar-num">04</span>
           <div class="pillar-content">
-            <h4>Sortir des cases</h4>
-            <p>Vous pensez vite, beaucoup, ou autrement que ce qu'on attend de vous ? Les méthodes standard tombent souvent à côté. On construit sur mesure.</p>
+            <h4>Les esprits hors des cases</h4>
+            <p>Vous pensez vite, intensément, autrement que ce que l'on attend de vous ? Les méthodes standard tombent alors souvent à côté. Nous construirons sur mesure.</p>
           </div>
         </div>
       </div>
@@ -439,31 +460,87 @@ section[id]{scroll-margin-top:4rem}
         <div class="about-name">L'Atelier<br>du Pas Suivant</div>
         <div class="about-role">Ce que vous trouverez en séance</div>
         <div class="about-credentials">
-          <div class="credential">Une écoute attentive<br>Ce que vous dites, comment vous le dites, ce qui ne colle pas tout à fait</div>
-          <div class="credential">De la clarté<br>Quand tout s'emmêle, on démêle un fil à la fois</div>
-          <div class="credential">L'attention aux émotions<br>Les reconnaître, leur donner leur juste place</div>
-          <div class="credential">Du concret<br>Des outils pour reprendre la main quand la pression monte</div>
-          <div class="credential">La méditation<br>Zazen et vipassana, plusieurs années de pratique</div>
-          <div class="credential">L'étude<br>Philosophie, attention, linguistique</div>
+          <div class="credential">Une attention entière<br>Vos mots, vos silences, ce qui ne colle pas tout à fait</div>
+          <div class="credential">De la clarté<br>Quand tout s'emmêle, on démêle un fil après l'autre</div>
+          <div class="credential">Une lecture des émotions<br>Les reconnaître, les nommer, leur donner leur juste place</div>
+          <div class="credential">De la franchise<br>Je dis ce que je vois, toujours avec respect</div>
+          <div class="credential">Du concret<br>Des outils éprouvés pour reprendre la main sous la pression</div>
+          <div class="credential">La pratique contemplative<br>Zazen et vipassana, plusieurs années de pratique</div>
         </div>
         <div class="langs" style="margin-top:2rem">
           <span class="lang-tag">Français</span>
           <span class="lang-tag">Anglais</span>
         </div>
-        <div style="margin-top:1rem;font-size:0.85rem;color:rgba(245,242,237,0.55);font-style:italic;line-height:1.5">
-          Le grec, l'arabe et l'hébreu m'intéressent aussi, comme d'autres manières de penser.
-        </div>
       </div>
       <div class="about-right fade-in" style="transition-delay:0.15s">
-        <p>Un atelier, c'est un endroit où l'on travaille. On y prend le temps, on essaie, on ajuste. <strong>Quand on se demande beaucoup à soi-même, on a besoin d'un accompagnement qui suive.</strong></p>
-        <p>Je m'appuie sur les approches comportementales, les pratiques contemplatives et une étude continue de l'attention, de la décision et de la communication. <strong>Aucune méthode ne suffit seule.</strong> Je prends l'outil qui sert votre situation.</p>
-        <p>La philosophie et la linguistique nourrissent ma façon d'écouter et de questionner. Je continue à étudier, parce qu'une pratique qui n'apprend plus finit par tourner en rond.</p>
-        <div class="quote">« Je ne cherche pas à vous séduire. Je cherche à vous être utile. »</div>
-        <p>Le travail et la vie personnelle <strong>ne sont pas deux mondes séparés.</strong> L'un nourrit l'autre, ou le freine. On peut regarder les deux.</p>
-        <p>Je pratique le zazen et vipassana depuis plusieurs années. <strong>Observer avant de réagir, voir ses propres réflexes sans se juger</strong> : je le travaille pour moi, et ça se retrouve dans ma façon de vous accompagner.</p>
-        <p>Pour savoir si ma façon de travailler vous convient, le plus simple est d'en parler.</p>
+        <p>Un atelier est un lieu où l'on travaille. On y prend le temps, on regarde la matière de près, on essaie, on reprend. <strong>Celui-ci est consacré à une chose : le pas que vous avez à faire maintenant.</strong></p>
+        <p>Quand on se demande beaucoup à soi-même, on a besoin d'un interlocuteur qui ne s'arrête pas à la surface. <strong>L'accompagnement doit être à la hauteur de l'exigence que vous vous imposez.</strong></p>
+        <p>Je puise à plusieurs sources : les sciences du comportement et des émotions, la philosophie antique, les traditions contemplatives, la linguistique. Aucune ne suffit seule. <strong>Je prends ce qui sert votre situation, et je continue d'étudier.</strong></p>
+        <div class="quote">« Je ne cherche pas à vous séduire. Je cherche à vous être réellement utile. »</div>
+        <p>Le travail et la vie personnelle <strong>ne sont pas deux mondes séparés.</strong> Ce qui pèse d'un côté déborde sur l'autre, et ce qui s'apaise d'un côté soulage l'autre. Nous regarderons les deux, autant que vous le souhaitez.</p>
+        <p>Je pratique le zazen et vipassana depuis plusieurs années. <strong>Observer avant de réagir, voir ses propres réflexes sans se juger, revenir au présent quand l'esprit s'emballe</strong> : je le travaille pour moi-même avant de le proposer à d'autres.</p>
+        <p>Pour savoir si cette manière de travailler vous convient, le plus simple reste d'en parler.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- INSPIRATIONS -->
+<section id="inspirations" style="border-top:0.5px solid var(--border)">
+  <div class="container">
+    <div class="fade-in">
+      <span class="section-tag">Ce qui nourrit mon travail</span>
+      <h2 class="section-title">Des chercheurs, des praticiens,<br><em>des philosophes et des textes anciens.</em></h2>
+      <p class="sources-intro">Les questions que vous portez ne sont pas nouvelles. Comment tenir sous la pression ? Que faire de la colère, de la peur, de la honte ? Qu'est-ce qui dépend de moi ? Des chercheurs les étudient aujourd'hui, des sages les méditent depuis des siècles. Je m'inspire tout à la fois des uns et des autres.</p>
+    </div>
+    <div class="sources fade-in">
+      <div class="source-group">
+        <h3>Lire les émotions et le corps</h3>
+        <dl>
+          <dt>Paul Ekman</dt>
+          <dd>Ses recherches portent sur les émotions et leur expression sur le visage. Elles apprennent à regarder ce qui passe avant les mots, avec précision et avec prudence.</dd>
+          <dt>Dacher Keltner</dt>
+          <dd>Ses travaux sur la compassion, l'émerveillement et le pouvoir le rappellent : les émotions ne font pas que nous agiter. Elles nous relient, et parfois nous agrandissent.</dd>
+          <dt>Joe Navarro</dt>
+          <dd>Son travail sur le langage du corps invite à observer finement, à chercher la cohérence entre plusieurs signes, et à ne jamais conclure sur un seul geste.</dd>
+        </dl>
+      </div>
+      <div class="source-group">
+        <h3>Comprendre ce que l'on pense et ressent</h3>
+        <dl>
+          <dt>Aaron T. Beck</dt>
+          <dd>Il a montré combien nos interprétations colorent ce que nous vivons. Repérer une pensée qui s'impose d'elle-même, c'est déjà reprendre le droit de l'examiner.</dd>
+          <dt>Marsha Linehan</dt>
+          <dd>Elle a su tenir ensemble deux mouvements que l'on oppose souvent : accepter pleinement ce qui est, et travailler à changer.</dd>
+          <dt>Brené Brown</dt>
+          <dd>Ses recherches sur la vulnérabilité, la honte et le courage disent une chose essentielle : se montrer sans armure demande une force considérable.</dd>
+        </dl>
+      </div>
+      <div class="source-group">
+        <h3>La sagesse des stoïciens</h3>
+        <dl>
+          <dt>Épictète</dt>
+          <dd>Distinguer ce qui dépend de nous de ce qui n'en dépend pas. Peu d'idées libèrent autant d'énergie, et peu sont aussi exigeantes à vivre.</dd>
+          <dt>Marc Aurèle</dt>
+          <dd>Un empereur chargé d'immenses responsabilités, qui écrivait pour lui-même afin de garder le cap. Ses Pensées restent une école de retour à soi.</dd>
+          <dt>Sénèque</dt>
+          <dd>Le temps est notre bien le plus précieux, et celui que nous laissons filer le plus facilement. Il invite à le reprendre sans attendre.</dd>
+        </dl>
+      </div>
+      <div class="source-group">
+        <h3>Les textes anciens et la pratique assise</h3>
+        <dl>
+          <dt>Les textes sacrés</dt>
+          <dd>Depuis des siècles, des traditions très différentes méditent sur l'épreuve, la patience, le pardon et le sens. Je les lis avec respect. Vos convictions vous appartiennent, et rien ne vous sera imposé.</dd>
+          <dt>Zazen et vipassana</dt>
+          <dd>S'asseoir, observer, laisser passer sans réagir aussitôt. Cela s'apprend avec le corps autant qu'avec la tête, et je le pratique depuis plusieurs années.</dd>
+          <dt>La philosophie et la linguistique</dt>
+          <dd>Les mots que nous choisissons dessinent ce que nous croyons possible. Le grec, l'arabe et l'hébreu m'intéressent aussi, comme d'autres manières de penser le monde.</dd>
+        </dl>
+      </div>
+    </div>
+    <blockquote class="sources-quote fade-in">« Parmi les choses, les unes dépendent de nous, les autres n'en dépendent pas. »<cite>Épictète, Manuel</cite></blockquote>
+    <p class="sources-note fade-in">Je m'inspire librement de ces auteurs et de ces textes, sans parler en leur nom. Ces références ne font pas de nos séances une psychothérapie. En séance, on ne récite pas des auteurs : tout part de votre situation.</p>
   </div>
 </section>
 
@@ -473,19 +550,20 @@ section[id]{scroll-margin-top:4rem}
     <div class="fade-in">
       <span class="section-tag">Comment je travaille</span>
       <h2 class="section-title">Trois façons<br><em>de travailler ensemble.</em></h2>
+      <p class="offres-intro">Chaque format a son ampleur. Tous partagent la même exigence : un travail en tête à tête, préparé, suivi, et dont vous gardez une trace écrite.</p>
     </div>
     <div class="offres-grid fade-in" style="transition-delay:0.1s">
       <div class="offre" role="button" tabindex="0" aria-haspopup="dialog" onclick="openModal('cartographie')">
         <span class="offre-name">Cartographie</span>
         <div class="offre-title">Séance unique</div>
-        <div class="offre-tagline">Deux heures pour faire le point.</div>
+        <div class="offre-tagline">Faire le point, sérieusement.</div>
         <ul class="offre-details">
           <li>Un état des lieux de votre situation</li>
           <li>Vos réflexes et vos ressources, mis en lumière</li>
           <li>Une synthèse écrite sous 48 h</li>
           <li>En visio, 120 minutes</li>
         </ul>
-        <div class="offre-price">250 €</div>
+        <div class="offre-price">250 €</div>
         <span class="offre-price-sub">Une séance, sans suite obligatoire</span>
         <div class="offre-discover">Voir le détail →</div>
       </div>
@@ -500,24 +578,28 @@ section[id]{scroll-margin-top:4rem}
           <li>Un point d'étape écrit chaque mois</li>
           <li>Des exercices entre les séances, adaptés à vous</li>
         </ul>
-        <div class="offre-price">2 100 €</div>
-        <span class="offre-price-sub">Payable en 2 fois</span>
+        <div class="offre-price">2 100 €</div>
+        <span class="offre-price-sub">En 2 fois, arrangements possibles</span>
         <div class="offre-discover">Voir le détail →</div>
       </div>
       <div class="offre" role="button" tabindex="0" aria-haspopup="dialog" onclick="openModal('integral')">
         <span class="offre-name">Intégral</span>
         <div class="offre-title">6 mois</div>
-        <div class="offre-tagline">Six mois pour les grands virages.</div>
+        <div class="offre-tagline">Six mois pour les grands tournants.</div>
         <ul class="offre-details">
           <li>14 séances de 90 min en visio sur 6 mois</li>
           <li>Un travail sur plusieurs axes : travail, vie personnelle, relations</li>
           <li>Vous pouvez m'écrire entre les séances : réponse sous 24 h</li>
           <li>Une synthèse finale de tout le chemin</li>
         </ul>
-        <div class="offre-price">4 200 €</div>
-        <span class="offre-price-sub">Payable en 3 fois</span>
+        <div class="offre-price">4 200 €</div>
+        <span class="offre-price-sub">En 3 fois, arrangements possibles</span>
         <div class="offre-discover">Voir le détail →</div>
       </div>
+    </div>
+    <div class="offres-paiement fade-in">
+      <h3>Si le règlement pose question, parlons-en.</h3>
+      <p>Des facilités de paiement peuvent être proposées au cas par cas. Un échéancier différent, des dates qui tiennent compte de votre situation : dites-le dès le premier échange, <a href="#contact" data-formule="appel">nous pouvons nous arranger</a>. Ce qui est convenu est ensuite écrit clairement, avant de commencer.</p>
     </div>
   </div>
 </section>
@@ -528,8 +610,8 @@ section[id]{scroll-margin-top:4rem}
     <button type="button" aria-label="Fermer" class="modal-close" onclick="closeModal('cartographie')">✕</button>
     <span class="modal-tag">Cartographie</span>
     <div class="modal-title">Séance unique</div>
-    <div class="modal-tagline">Deux heures pour faire le point.</div>
-    <div class="modal-desc">Deux heures pour poser les choses à plat et voir clair : ce qui pèse, ce que vous savez déjà faire sans plus le compter, et par où commencer. Vous repartez avec un document écrit pour vous.</div>
+    <div class="modal-tagline">Faire le point, sérieusement.</div>
+    <div class="modal-desc">Deux heures entières pour poser les choses à plat et voir clair. Ce qui pèse aujourd'hui, ce qui se répète, ce que vous savez déjà faire sans plus le compter, et ce qui mérite d'être travaillé en premier. Vous repartez avec un document écrit pour vous, que vous pourrez relire à tête reposée.</div>
     <ul class="modal-details">
           <li>Un état des lieux de votre situation</li>
           <li>Vos réflexes et vos ressources, mis en lumière</li>
@@ -538,9 +620,9 @@ section[id]{scroll-margin-top:4rem}
           <li>En visio, 120 minutes</li>
         </ul>
     <div class="modal-price-block">
-      <span class="modal-price">250 €</span>
+      <span class="modal-price">250 €</span>
       <span class="modal-price-sub">Rien ne vous engage à continuer</span>
-      <div class="modal-payment"><strong>Modalités de paiement</strong><br>En une fois, à la réservation, par virement bancaire.</div>
+      <div class="modal-payment"><strong>Modalités de paiement</strong><br>En une fois, à la réservation, par virement bancaire.<div class="modal-facilites">Des facilités de paiement peuvent être proposées au cas par cas.</div></div>
     </div>
     <a href="#contact" class="modal-cta" data-formule="cartographie" onclick="closeModal('cartographie')">Demander un échange à ce sujet →</a>
   </div>
@@ -552,7 +634,7 @@ section[id]{scroll-margin-top:4rem}
     <span class="modal-tag">Architecture</span>
     <div class="modal-title">Programme de 3 mois</div>
     <div class="modal-tagline">Trois mois sur un axe qui compte.</div>
-    <div class="modal-desc">On choisit un axe à la première séance, et on le travaille pour de bon. Le stress, la clarté au moment de décider, le rapport à l'autorité ou à l'échec, la façon de repartir après une rupture professionnelle.</div>
+    <div class="modal-desc">On choisit un axe dès la première séance, et on lui consacre trois mois entiers. La pression et la manière de la porter, la clarté au moment de trancher, le rapport à l'autorité ou à l'échec, la façon de repartir après une rupture professionnelle. Chaque séance a un objet précis. Entre deux rencontres, vous essayez, vous observez, et nous ajustons.</div>
     <ul class="modal-details">
           <li>8 séances de 90 minutes, environ toutes les deux semaines</li>
           <li>Un axe prioritaire, qu'on ajuste en route</li>
@@ -561,9 +643,9 @@ section[id]{scroll-margin-top:4rem}
           <li>Vos questions par message entre deux séances</li>
         </ul>
     <div class="modal-price-block">
-      <span class="modal-price">2 100 €</span>
+      <span class="modal-price">2 100 €</span>
       <span class="modal-price-sub">Soit environ 262 € par séance, écrits compris</span>
-      <div class="modal-payment"><strong>Modalités de paiement</strong><br>1 050 € à la signature, 1 050 € après la 4e séance. Par virement bancaire.</div>
+      <div class="modal-payment"><strong>Modalités de paiement</strong><br>1 050 € à la signature, 1 050 € après la 4e séance. Par virement bancaire.<div class="modal-facilites">Des facilités de paiement peuvent être proposées au cas par cas.</div></div>
     </div>
     <a href="#contact" class="modal-cta" data-formule="architecture" onclick="closeModal('architecture')">Demander un échange à ce sujet →</a>
   </div>
@@ -574,8 +656,8 @@ section[id]{scroll-margin-top:4rem}
     <button type="button" aria-label="Fermer" class="modal-close" onclick="closeModal('integral')">✕</button>
     <span class="modal-tag">Intégral</span>
     <div class="modal-title">Accompagnement de 6 mois</div>
-    <div class="modal-tagline">Six mois pour les grands virages.</div>
-    <div class="modal-desc">Quand plusieurs choses bougent en même temps, le travail, la vie personnelle, les relations, on a besoin de durée. On prend le temps de tout regarder, une chose après l'autre.</div>
+    <div class="modal-tagline">Six mois pour les grands tournants.</div>
+    <div class="modal-desc">Certaines périodes bouleversent tout à la fois : le travail, la vie personnelle, les relations, parfois le sens que l'on donne à l'ensemble. Il faut alors de la durée et de la continuité. Pendant six mois, on regarde ces questions une à une, sans les isoler les unes des autres.</div>
     <ul class="modal-details">
           <li>14 séances de 90 minutes sur 6 mois</li>
           <li>Un travail sur plusieurs axes</li>
@@ -584,9 +666,9 @@ section[id]{scroll-margin-top:4rem}
           <li>Une synthèse finale de tout le chemin parcouru</li>
         </ul>
     <div class="modal-price-block">
-      <span class="modal-price">4 200 €</span>
-      <span class="modal-price-sub">Pour les périodes de grand changement</span>
-      <div class="modal-payment"><strong>Modalités de paiement</strong><br>En trois fois : 1 680 € à la signature, 1 260 € au 2e mois, 1 260 € au 4e mois. Par virement bancaire.</div>
+      <span class="modal-price">4 200 €</span>
+      <span class="modal-price-sub">Pour les grands tournants d'une vie</span>
+      <div class="modal-payment"><strong>Modalités de paiement</strong><br>En trois fois : 1 680 € à la signature, 1 260 € au 2e mois, 1 260 € au 4e mois. Par virement bancaire.<div class="modal-facilites">Des facilités de paiement peuvent être proposées au cas par cas.</div></div>
     </div>
     <a href="#contact" class="modal-cta" data-formule="integral" onclick="closeModal('integral')">Demander un échange à ce sujet →</a>
   </div>
@@ -601,43 +683,44 @@ section[id]{scroll-margin-top:4rem}
     </div>
     <div class="faq-list fade-in" style="transition-delay:0.1s;margin-top:3rem">
       <details class="faq-item">
-        <summary>C'est quoi, la différence avec un conseil ?</summary>
+        <summary>En quoi est-ce différent d'un conseil ?</summary>
         <div class="faq-answer">
-          <p>Je ne vais pas vous dire quoi faire. On travaille sur ce que vous vivez maintenant et ce qui arrive : une décision, un réflexe qui freine, une capacité à développer. Le but, c'est que vous voyiez plus clair et que vous agissiez par vous-même.</p>
-          <p>Ce n'est ni un acte médical, ni une psychothérapie. Si ce que vous traversez demande autre chose, je vous le dis franchement et je peux vous orienter.</p>
+          <p>Un conseil vous dit quoi faire. Je préfère que vous voyiez assez clair pour le décider par vous-même. On travaille sur ce que vous vivez maintenant et sur ce qui vient : une décision, un réflexe qui freine, une capacité à développer.</p>
+          <p>Ce travail n'est ni un acte médical, ni une psychothérapie. Si ce que vous traversez demande autre chose, je vous le dirai franchement et je pourrai vous orienter.</p>
         </div>
       </details>
       <details class="faq-item">
-        <summary>Quand est-ce que ça change quelque chose ?</summary>
+        <summary>Quand quelque chose commence-t-il à changer ?</summary>
         <div class="faq-answer">
-          <p>La séance Cartographie éclaire déjà le tableau, avec une synthèse écrite sous 48 heures.</p>
-          <p>Pour des changements de fond, il faut plusieurs séances : c'est le rôle des formats Architecture (3 mois) et Intégral (6 mois). Je ne vous promets pas un résultat. Je m'engage à travailler sérieusement avec vous.</p>
+          <p>La séance Cartographie éclaire déjà le tableau, et vous en gardez une trace écrite sous 48 heures.</p>
+          <p>Les changements profonds demandent davantage. C'est la raison d'être des formats Architecture et Intégral. Je ne vous promettrai aucun résultat. Je m'engage à travailler sérieusement avec vous, aussi longtemps que cela garde du sens.</p>
         </div>
       </details>
       <details class="faq-item">
-        <summary>C'est pour qui ?</summary>
+        <summary>À qui s'adresse ce travail ?</summary>
         <div class="faq-answer">
-          <p>Souvent des personnes en responsabilité : cadres, dirigeants, fondateurs, métiers intellectuels ou créatifs. Beaucoup se demandent énormément.</p>
-          <p>Si vous avez envie d'un vrai travail, la porte est ouverte.</p>
+          <p>Souvent à des personnes en responsabilité : cadres, dirigeants, fondateurs, métiers intellectuels ou créatifs. Leurs décisions ont un poids, et leur exigence envers elles-mêmes aussi.</p>
+          <p>Aucun titre n'est requis. Ce qui compte, c'est l'envie d'un travail réel.</p>
         </div>
       </details>
       <details class="faq-item">
-        <summary>Comment se passe une séance ?</summary>
+        <summary>Comment se déroule une séance ?</summary>
         <div class="faq-answer">
-          <p>En visio, au calme, en confidentialité. On part de maintenant, on s'arrête sur une scène précise, on met des mots, et on choisit une chose à essayer ou à observer avant la prochaine fois.</p>
+          <p>En visio, dans un endroit calme, en confidentialité. On part de maintenant : ce qui s'est passé, ce qui vous occupe. On s'arrête sur une scène précise, regardée de près comme un arrêt sur image. On met des mots. On choisit enfin une chose à essayer ou à observer avant la fois suivante.</p>
           <p>Côté écrit : une synthèse après la séance Cartographie, un point d'étape chaque mois en Architecture, une synthèse finale en Intégral.</p>
         </div>
       </details>
       <details class="faq-item">
         <summary>Et si j'hésite ?</summary>
         <div class="faq-answer">
-          <p>C'est normal. On commence par 20 minutes au téléphone, offertes. On vérifie ensemble que le cadre correspond à ce que vous cherchez, sans pression. Si on conclut que ce n'est pas le bon moment ou pas le bon cadre, je vous le dis.</p>
+          <p>L'hésitation est légitime. S'engager dans un tel travail n'est pas anodin. Les 20 minutes au téléphone servent précisément à cela : vérifier ensemble que ce cadre correspond à ce que vous cherchez, sans pression. Si ce n'est pas le bon moment ou pas le bon cadre, je vous le dirai.</p>
         </div>
       </details>
       <details class="faq-item">
-        <summary>Comment se fait le paiement ?</summary>
+        <summary>Comment se fait le paiement, et peut-on s'arranger ?</summary>
         <div class="faq-answer">
-          <p>Par virement. Cartographie à la réservation, Architecture en deux fois (50/50), Intégral en trois fois (40/30/30). Les échéances sont écrites dans le contrat, signé avant de commencer.</p>
+          <p>Par virement. La Cartographie se règle à la réservation, Architecture en deux fois (50/50), Intégral en trois fois (40/30/30).</p>
+          <p>Oui, on peut s'arranger. Des facilités de paiement peuvent être proposées au cas par cas. Dites-moi simplement où vous en êtes, sans gêne. Ce que nous décidons ensemble est écrit avant de commencer.</p>
         </div>
       </details>
       <details class="faq-item">
@@ -654,13 +737,13 @@ section[id]{scroll-margin-top:4rem}
 <section class="contact" id="contact">
   <div class="container">
     <span class="section-tag">Prendre contact</span>
-    <h2 class="section-title fade-in">On se parle ?<br><em>Quelques lignes suffisent.</em></h2>
-    <p class="contact-sub fade-in">Vous savez exactement ce que vous cherchez, ou vous sentez seulement que quelque chose doit bouger ? Les deux sont une bonne raison d'écrire.</p>
+    <h2 class="section-title fade-in">On se parle ?<br><em>Le premier pas commence là.</em></h2>
+    <p class="contact-sub fade-in">Vous savez précisément ce que vous cherchez, ou vous sentez seulement que quelque chose doit bouger. Les deux sont de bonnes raisons d'écrire. Quelques lignes suffisent, avec vos propres mots.</p>
     <div class="free-call-banner fade-in">
       <div class="free-call-icon">📞</div>
       <div class="free-call-text">
         <strong>Échange téléphonique offert : 20 minutes, sans engagement</strong>
-        <span>Vous me dites où vous en êtes, on voit si le coaching est le bon cadre. Si ce n'est pas le cas, je vous le dis.</span>
+        <span>Vous me dites où vous en êtes. Nous voyons ensemble si ce travail est le bon cadre pour vous. Si ce n'est pas le cas, je vous le dirai.</span>
       </div>
     </div>
     <div class="contact-form fade-in">
@@ -718,7 +801,7 @@ section[id]{scroll-margin-top:4rem}
   <div class="footer-grid">
     <div>
       <div class="footer-brand">L'Atelier du Pas Suivant</div>
-      <p class="footer-tagline">Coaching individuel en visio. On regarde ce qui se passe, puis on avance pas à pas.</p>
+      <p class="footer-tagline">Coaching individuel en visio. Regarder avec rigueur ce qui se joue, puis avancer pas à pas.</p>
     </div>
     <div class="footer-col">
       <h4>Navigation</h4>
@@ -726,6 +809,7 @@ section[id]{scroll-margin-top:4rem}
         <li><a href="#manifeste">Point de départ</a></li>
         <li><a href="#approche">Approche</a></li>
         <li><a href="#atelier">L'Atelier</a></li>
+    <li><a href="#inspirations">Inspirations</a></li>
         <li><a href="#offres">Offres</a></li>
         <li><a href="#faq">FAQ</a></li>
         <li><a href="#contact">Contact</a></li>
